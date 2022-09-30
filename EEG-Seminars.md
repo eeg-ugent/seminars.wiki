@@ -8,18 +8,19 @@ The EEG seminar series is organized with the support of the doctoral schools of 
 
 ## Program 2022-23
 
-### Nov 25th - Spatial filtering
-13:00 - 17:00 <br/>
+### Nov 25th - Spatial filtering - 13:00 - 17:00
+Spatial filtering methods (including e.g. Laplacian, ICA, PCA and generalized eigendecomposition) are widely applied in research and industry to reduce data-dimensionality and increase SNR. They can be used to denoise and to analyze data and offer interesting opportunities to increase the power of our analyses.<br/>
+
 Speaker 1: [Dr. Natalie Schaworonkow](http://mnemai.org/)  (Ernst Strüngmann Institute, Frankfurt, DE)<br/>
+Natalie is a postdoctoral researcher at the Ernst Strüngmann Insitute in Frankfurt am Main in Germany. She works with David Poeppel to investigate dynamics of neural oscillations in EEG/MEG/ECoG/LFP data, and loves to post beautiful animations of the phenomena she studies on [twitter](https://twitter.com/nschawor).<br/>
+
 Speaker 2: TBD<br/>
 
-Spatial filtering methods (including e.g. Laplacian, ICA, PCA and generalized eigendecomposition) are widely applied in both research and industry to reduce data-dimensionality and increase signal-to-noise ratio. They can be used both to denoise data and to analyze data and offer interesting opportunities to increase the power of our analyses.
+### May 12th - Frequency tagging and neural entrainment - 13:00 - 17:00
+Frequency tagging probes the EEG for the level of processing of a certain stimulus. It can be used in fundamental research and also has industrial applications such as in brain computer interfaces. Our two speakers will offer a visual and an auditory perspective on frequency tagging and the phenomenon of neural entrainment.<br/>
 
-### May 12th - Frequency tagging and neural entrainment
-13:00 - 17:00<br/>
 Speaker 1: [Dr. Christian Keitel](https://www.stir.ac.uk/people/1403475#research)  (University of Stirling, Stirling, SC)<br/> 
 Christian is interested in how our visual system deals with ongoing dynamic stimulation as we experience it in our everyday lives. He also undertakes frequent excursions into the areas of multi-sensory processing, intrinsic brain rhythms and, most recently, relationships between rhythmic brain activity and other physiological signals (pupil diameter, for example).<br/>
+
 Speaker 2: [Dr. Anne Keitel](https://www.dundee.ac.uk/people/anne-keitel)  (University of Dundee, Dundee, SC)<br/> 
 Anne's lab at the School of Social Sciences at the University of Dundee investigates the neural underpinnings of speech, music and rhythm processing. A recurring theme is the interplay of the oscillatory organization of the brain and (quasi-) rhythmic naturalistic stimuli such as speech and music.
-
-Frequency tagging probes the EEG for the level of processing of a certain stimulus. It can be used in fundamental research and also has industrial applications such as in brain computer interfaces. Our two speakers will offer a visual and an auditory perspective on frequency tagging and the phenomenon of neural entrainment.
