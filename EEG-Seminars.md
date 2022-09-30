@@ -4,6 +4,8 @@ Our EEG seminar series showcases state-of-the-art EEG analysis methods. Every ye
 
 The EEG seminar series is organized with the support of the Flemish government and of the doctoral schools of Social and Behavioural Sciences (SBS), Natural Sciences (NS), Life Sciences and Medicine (LSM) & Arts, Humanities and Law (AHL) of Ghent University. PhD students have the opportunity to receive credit with their doctoral schools for their participation (Transferable Skills - cluster "onderzoek & valorisatie").  
 
+For any questions, please e-mail the organizers Roos Doekemeijer (roos dot doekemeijer at ugent dot be) or Raquel London (raquel dot london at ugent dot be)
+
 ## Program 2022-23
 
 ### Nov 25th - Spatial filtering - 13:00 - 17:00
