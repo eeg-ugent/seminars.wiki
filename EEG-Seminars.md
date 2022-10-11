@@ -1,8 +1,10 @@
 Our EEG seminar series showcases state-of-the-art EEG analysis methods. Every year, two in-person seminars are organized, each featuring two (international) speakers on a common topic. This year we focus on spatial filtering (Nov 25th 2022) and on frequency tagging & neural entrainment (May 12th 2023). We aim to foster an inspiring and interdisciplinary environment for PhD students, Post-Doc's and PI's to discuss the exciting possibilities EEG has to offer. 
 
-[Registration](https://webappsx.ugent.be/eventManager/events/eeg) (Free but required)
-
+### Doctoral schools
 The EEG seminar series is organized with the support of the Flemish government and of the doctoral schools of Social and Behavioural Sciences (SBS), Natural Sciences (NS), Life Sciences and Medicine (LSM) & Arts, Humanities and Law (AHL) of Ghent University. PhD students have the opportunity to receive credit with their doctoral schools for their participation (Transferable Skills - cluster "onderzoek & valorisatie").  
+
+### Registration
+[Registration](https://webappsx.ugent.be/eventManager/events/eeg) is free but required. If you are not a PhD student or are not participating for doctoral schools credit, and you only want to attend one lecture, please register and maybe shoot us an email to let us know which session you want to attend (roos dot doekemeijer at ugent dot be).
 
 For any questions, please e-mail the organizers Roos Doekemeijer (roos dot doekemeijer at ugent dot be) or Raquel London (raquel dot london at ugent dot be)
 
