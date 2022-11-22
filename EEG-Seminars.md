@@ -19,6 +19,15 @@ Natalie is a postdoctoral researcher at the Ernst Strüngmann Insitute in Frankf
 Speaker 2: [Dr. Simon Geirnaert](https://www.esat.kuleuven.be/stadius/person.php?id=2250) (KU Leuven, BE)<br/>
 Simon is a mathematical engineer with an expertise in signal processing and data mining. His research focuses on using the EEG to decode the locus of attention, and improve the performance of hearing aids. As a science communication enthusiast, he develops [video abstracts](https://www.youtube.com/channel/UCLSl9kM0FNGIjCRDjGYeY4Q), writes science blogs, and loves to deliver workshops and presentations.
 
+**Full program**<br/>
+13:00 Introduction<br/>
+13:15 Lecture 1: Natalie Schaworonkow<br/>
+14:15 Coffee break<br/>
+14:45 Lecture 2: Simon Geirnaert<br/>
+15:45 Coffee break<br/>
+16:15 Informal panel discussion with the speakers for PhD students<br/>
+17:00 Closing with drinks and snacks <br/>
+
 ### May 12th - Frequency tagging and neural entrainment - 13:00 - 17:00
 Frequency tagging probes the EEG for the level of processing of a certain stimulus. It can be used in fundamental research and also has industrial applications such as in brain computer interfaces. Our two speakers will offer a visual and an auditory perspective on frequency tagging and the phenomenon of neural entrainment.<br/>
 
