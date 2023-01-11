@@ -1,16 +1,10 @@
 Our EEG seminar series showcases state-of-the-art EEG analysis methods. Every year, two in-person seminars are organized, each featuring two (international) speakers on a common topic. This year we focus on spatial filtering (Nov 25th 2022) and on frequency tagging & neural entrainment (May 12th 2023). We aim to foster an inspiring and interdisciplinary environment for PhD students, Post-Doc's and PI's to discuss the exciting possibilities EEG has to offer. 
 
-### Doctoral schools
-The EEG seminar series is organized with the support of the Flemish government and of the doctoral schools of Social and Behavioural Sciences (SBS), Natural Sciences (NS), Life Sciences and Medicine (LSM) & Arts, Humanities and Law (AHL) of Ghent University. PhD students have the opportunity to receive credit with their doctoral schools for their participation (Transferable Skills - cluster "onderzoek & valorisatie").  
-
-### Registration
-[Registration](https://webappsx.ugent.be/eventManager/events/eeg) is free but required. If you are not a PhD student or are not participating for doctoral schools credit, and you only want to attend one lecture, please register and maybe shoot us an email to let us know which session you want to attend (roos dot doekemeijer at ugent dot be).
-
-For any questions, please e-mail the organizers Roos Doekemeijer (roos dot doekemeijer at ugent dot be) or Raquel London (raquel dot london at ugent dot be)
-
 ## Program 2022-23
 
 ### Nov 25th - Spatial filtering - 13:00 - 17:00
+<details><summary>click here for more</summary><p>
+
 Spatial filtering methods (including e.g. Laplacian, ICA, PCA and generalized eigendecomposition) are widely applied in research and industry to reduce data-dimensionality and increase SNR. They can be used to denoise and to analyze data and offer interesting opportunities to increase the power of our analyses.<br/>
 
 Speaker 1: [Dr. Natalie Schaworonkow](http://mnemai.org/)  (Ernst Strüngmann Institute, Frankfurt, DE)<br/>
@@ -27,6 +21,8 @@ Simon is a mathematical engineer with an expertise in signal processing and data
 15:45 Coffee break<br/>
 16:15 Informal panel discussion with the speakers for PhD students<br/>
 17:00 Closing with drinks and snacks <br/>
+</p>
+</details>
 
 ### May 12th - Frequency tagging and neural entrainment - 13:00 - 17:00
 Frequency tagging probes the EEG for the level of processing of a certain stimulus. It can be used in fundamental research and also has industrial applications such as in brain computer interfaces. Our two speakers will offer a visual and an auditory perspective on frequency tagging and the phenomenon of neural entrainment.<br/>
@@ -36,3 +32,11 @@ Christian is interested in how our visual system deals with ongoing dynamic stim
 
 Speaker 2: [Dr. Anne Keitel](https://www.dundee.ac.uk/people/anne-keitel)  (University of Dundee, Dundee, SC)<br/> 
 Anne's lab at the School of Social Sciences at the University of Dundee investigates the neural underpinnings of speech, music and rhythm processing. A recurring theme is the interplay of the oscillatory organization of the brain and (quasi-) rhythmic naturalistic stimuli such as speech and music.
+
+### Doctoral schools
+The EEG seminar series is organized with the support of the Flemish government and of the doctoral schools of Social and Behavioural Sciences (SBS), Natural Sciences (NS), Life Sciences and Medicine (LSM) & Arts, Humanities and Law (AHL) of Ghent University. PhD students have the opportunity to receive credit with their doctoral schools for their participation (Transferable Skills - cluster "onderzoek & valorisatie").  
+
+### Registration
+[Registration](https://webappsx.ugent.be/eventManager/events/eeg) is free but required. If you are not a PhD student or are not participating for doctoral schools credit, and you only want to attend one lecture, please register and maybe shoot us an email to let us know which session you want to attend (roos dot doekemeijer at ugent dot be).
+
+For any questions, please e-mail the organizers Roos Doekemeijer (roos dot doekemeijer at ugent dot be) or Raquel London (raquel dot london at ugent dot be)
