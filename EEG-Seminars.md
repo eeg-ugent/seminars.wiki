@@ -33,6 +33,9 @@ Christian is interested in how our visual system deals with ongoing dynamic stim
 Speaker 2: [Dr. Anne Keitel](https://www.dundee.ac.uk/people/anne-keitel)  (University of Dundee, Dundee, SC)<br/> 
 Anne's lab at the School of Social Sciences at the University of Dundee investigates the neural underpinnings of speech, music and rhythm processing. A recurring theme is the interplay of the oscillatory organization of the brain and (quasi-) rhythmic naturalistic stimuli such as speech and music.
 
+Speaker 3: [Dr. Noor Seijdel](https://noorseijdel.github.io/) (Max Planck Institute for Psycholinguistics, NL)<br/>
+Noor uses computational models of visual processing (artificial neural networks, models of reading), neuroimaging and behavioral experiments. She is pioneering the use of Rapid Invisible Frequency Tagging to study the role of lower frequency oscillations in sensory processing and audiovisual integration.
+
 ### Doctoral schools
 The EEG seminar series is organized with the support of the Flemish government and of the doctoral schools of Social and Behavioural Sciences (SBS), Natural Sciences (NS), Life Sciences and Medicine (LSM) & Arts, Humanities and Law (AHL) of Ghent University. PhD students have the opportunity to receive credit with their doctoral schools for their participation (Transferable Skills - cluster "onderzoek & valorisatie").  
 
