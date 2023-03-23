@@ -36,10 +36,10 @@ Anne's lab at the School of Social Sciences at the University of Dundee investig
 Speaker 3: [Dr. Noor Seijdel](https://noorseijdel.github.io/) (Max Planck Institute for Psycholinguistics, NL)<br/>
 Noor uses computational models of visual processing (artificial neural networks, models of reading), neuroimaging and behavioral experiments. She is pioneering the use of Rapid Invisible Frequency Tagging to study the role of lower frequency oscillations in sensory processing and audiovisual integration.
 
+### Registration
+Registration will open soon, and is free (but required). 
+
 ### Doctoral schools
 The EEG seminar series is organized with the support of the Flemish government and of the doctoral schools of Social and Behavioural Sciences (SBS), Natural Sciences (NS), Life Sciences and Medicine (LSM) & Arts, Humanities and Law (AHL) of Ghent University. PhD students have the opportunity to receive credit with their doctoral schools for their participation (Transferable Skills - cluster "onderzoek & valorisatie").  
-
-### Registration
-[Registration](https://webappsx.ugent.be/eventManager/events/eeg) is free but required. If you are not a PhD student or are not participating for doctoral schools credit, and you only want to attend one lecture, please register and maybe shoot us an email to let us know which session you want to attend (roos dot doekemeijer at ugent dot be).
 
 For any questions, please e-mail the organizers Roos Doekemeijer (roos dot doekemeijer at ugent dot be) or Raquel London (raquel dot london at ugent dot be)
