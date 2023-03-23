@@ -1,4 +1,4 @@
-Our EEG seminar series showcases state-of-the-art EEG analysis methods. Every year, two in-person seminars are organized, each featuring two (international) speakers on a common topic. This year we focus on spatial filtering (Nov 25th 2022) and on frequency tagging & neural entrainment (May 12th 2023). We aim to foster an inspiring and interdisciplinary environment for PhD students, Post-Doc's and PI's to discuss the exciting possibilities EEG has to offer. 
+Our EEG seminar series showcases state-of-the-art EEG analysis methods. Every year, two in-person seminars are organized, each featuring (international) speakers on a common topic. This year we focus on spatial filtering (Nov 25th 2022) and on frequency tagging & neural entrainment (May 12th 2023). We aim to foster an inspiring and interdisciplinary environment for PhD students, Post-Doc's and PI's to discuss the exciting possibilities EEG has to offer. 
 
 ## Program 2022-23
 
