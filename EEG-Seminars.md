@@ -25,7 +25,7 @@ Simon is a mathematical engineer with an expertise in signal processing and data
 </details>
 
 ### May 12th 2023 - Frequency tagging and neural entrainment - 13:00 - 17:00
-Frequency tagging probes the EEG for the level of processing of a certain stimulus. It can be used in fundamental research and also has industrial applications such as in brain computer interfaces. Our two speakers will offer a visual and an auditory perspective on frequency tagging and the phenomenon of neural entrainment.<br/>
+Frequency tagging probes the EEG for the level of processing of a certain stimulus. It can be used in fundamental research and also has industrial applications such as in brain computer interfaces. Our speakers will offer technical and critical insights on frequency tagging and the phenomenon of neural entrainment from varied perspectives.<br/>
 
 Speaker 1: [Dr. Christian Keitel](https://www.stir.ac.uk/people/1403475#research)  (University of Stirling, Stirling, SC)<br/> 
 Christian is interested in how our visual system deals with ongoing dynamic stimulation as we experience it in our everyday lives. He also undertakes frequent excursions into the areas of multi-sensory processing, intrinsic brain rhythms and, most recently, relationships between rhythmic brain activity and other physiological signals (pupil diameter, for example).<br/>
