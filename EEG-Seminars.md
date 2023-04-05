@@ -37,7 +37,7 @@ Speaker 3: [Dr. Noor Seijdel](https://noorseijdel.github.io/) (Max Planck Instit
 Noor uses computational models of visual processing (artificial neural networks, models of reading), neuroimaging and behavioral experiments. She is pioneering the use of Rapid Invisible Frequency Tagging to study the role of lower frequency oscillations in sensory processing and audiovisual integration.
 
 ### Registration
-Registration is free, but required.
+Registration is free, but required.<br/>
 Please register [here](https://event.ugent.be/registration/event/27a4ac96-7ea4-46d8-b079-bff93adaacac).
 
 ### Doctoral schools
