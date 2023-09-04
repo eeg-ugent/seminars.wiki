@@ -27,14 +27,12 @@ Ingmar is a Post-Doctoral researcher in the Predictive Brain Lab (PBL), led by F
 ### May 31st 2024 - Single trial EEG analysis - 13:00 - 17:00
 Single trial EEG analysis allows researchers to capture rapid and transient neural events that may be smoothed out when averaging across trials. This enables a more precise understanding of the dynamics of brain processes and their temporal relationships.<br/>
 
-Speaker 1: [Dr. Christian Keitel](https://www.stir.ac.uk/people/1403475#research)  (University of Stirling, Stirling, SC)<br/> 
-Christian is interested in how our visual system deals with ongoing dynamic stimulation as we experience it in our everyday lives. He also undertakes frequent excursions into the areas of multi-sensory processing, intrinsic brain rhythms and, most recently, relationships between rhythmic brain activity and other physiological signals (pupil diameter, for example).<br/>
+Speaker 1: [Dr. Romy Frömer (tbc)](https://www.birmingham.ac.uk/staff/profiles/psychology/froemer-romy.aspx)  (University of Birmingham, UK)<br/> 
+Romy Frömer is an assistant professor at the University of Birmingham. She interested in how goals shape information processing prior to action, as well as when evaluating action outcomes e.g. to optimize learning. She is particularly interested in understanding how metacognition supports this flexibility in cognition. She uses EEG and computational modeling to answer these research questions<br/>
 
-Speaker 2: [Dr. Anne Keitel](https://www.dundee.ac.uk/people/anne-keitel)  (University of Dundee, Dundee, SC)<br/> 
-Anne's lab at the School of Social Sciences at the University of Dundee investigates the neural underpinnings of speech, music and rhythm processing. A recurring theme is the interplay of the oscillatory organization of the brain and (quasi-) rhythmic naturalistic stimuli such as speech and music.
+Speaker 2: tbc
 
-Speaker 3: [Dr. Noor Seijdel](https://noorseijdel.github.io/) (Max Planck Institute for Psycholinguistics, NL)<br/>
-Noor uses computational models of visual processing (artificial neural networks, models of reading), neuroimaging and behavioral experiments. She is pioneering the use of Rapid Invisible Frequency Tagging to study the role of lower frequency oscillations in sensory processing and audiovisual integration.
+Speaker 3: tbc
 
 ### Registration
 Registration is free, but required.<br/>
