@@ -1,4 +1,46 @@
-Our EEG seminar series showcases state-of-the-art EEG analysis methods. Every year, two in-person seminars are organized, each featuring (international) speakers on a common topic. This year we focus on spatial filtering (Nov 25th 2022) and on frequency tagging & neural entrainment (May 12th 2023). We aim to foster an inspiring and interdisciplinary environment for PhD students, Post-Doc's and PI's to discuss the exciting possibilities EEG has to offer. 
+Our EEG seminar series showcases state-of-the-art EEG analysis methods. Every year, two in-person seminars are organized, each featuring (international) speakers on a common topic. In 2023-24 the topics will be machine learning in EEG research (19-Okt-23) and single-trial EEG analysis (31-May-24). We aim to foster an inspiring and interdisciplinary environment for PhD students, Post-Doc's and PI's to discuss the exciting possibilities EEG has to offer. 
+
+## Program 2023-24
+
+### Oct 19th 2023 - EEG Machine Learning for science - 09:00 - 13:00
+
+By allowing data-driven discoveries, machine learning can identify unexpected associations between brain processes and cognitive functions. It can 
+integrate and analyze diverse data types such as EEG, behavior and model parameters.<br/>
+
+Speaker 1: [Prof. Diego Vidaurre](https://pure.au.dk/portal/en/persons/diego-vidaurre-henche(6f0f499e-8f69-4f1b-b085-c6fe574b7516).html)  (Aarhus University, DK)<br/>
+Diego Vidaurre is an Associate Professor at the Department of Clinical Health in Aarhus University, and honorary member of the Department of Psychiatry in Oxford University. He uses computational models to get a better understanding of the organization of spontaneous brain activity, characterise how the brain processes concurrent stimuli, and describe individual differences in how these processes occur.<br/>
+
+Speaker 2: [Dr. Simon Geirnaert](https://www.esat.kuleuven.be/stadius/person.php?id=2250) (KU Leuven, BE)<br/>
+Simon is a mathematical engineer with an expertise in signal processing and data mining. His research focuses on using the EEG to decode the locus of attention, and improve the performance of hearing aids. As a science communication enthusiast, he develops [video abstracts](https://www.youtube.com/channel/UCLSl9kM0FNGIjCRDjGYeY4Q), writes science blogs, and loves to deliver workshops and presentations.
+
+**Full program**<br/>
+09:00 Lecture 1: Diego Vidaurre <br/>
+10:00 Coffee break<br/>
+10:30 Lecture 2: Jelmer Borst <br/>
+11:30 Coffee break<br/>
+12:00 Lecture 3: Ingmar de Vries <br/>
+13:00 Closing <br/>
+
+### May 31st 2024 - Single trial EEG analysis - 13:00 - 17:00
+Single trial EEG analysis allows researchers to capture rapid and transient neural events that may be smoothed out when averaging across trials. This enables a more precise understanding of the dynamics of brain processes and their temporal relationships.<br/>
+
+Speaker 1: [Dr. Christian Keitel](https://www.stir.ac.uk/people/1403475#research)  (University of Stirling, Stirling, SC)<br/> 
+Christian is interested in how our visual system deals with ongoing dynamic stimulation as we experience it in our everyday lives. He also undertakes frequent excursions into the areas of multi-sensory processing, intrinsic brain rhythms and, most recently, relationships between rhythmic brain activity and other physiological signals (pupil diameter, for example).<br/>
+
+Speaker 2: [Dr. Anne Keitel](https://www.dundee.ac.uk/people/anne-keitel)  (University of Dundee, Dundee, SC)<br/> 
+Anne's lab at the School of Social Sciences at the University of Dundee investigates the neural underpinnings of speech, music and rhythm processing. A recurring theme is the interplay of the oscillatory organization of the brain and (quasi-) rhythmic naturalistic stimuli such as speech and music.
+
+Speaker 3: [Dr. Noor Seijdel](https://noorseijdel.github.io/) (Max Planck Institute for Psycholinguistics, NL)<br/>
+Noor uses computational models of visual processing (artificial neural networks, models of reading), neuroimaging and behavioral experiments. She is pioneering the use of Rapid Invisible Frequency Tagging to study the role of lower frequency oscillations in sensory processing and audiovisual integration.
+
+### Registration
+Registration is free, but required.<br/>
+Please register [here](https://event.ugent.be/registration/event/27a4ac96-7ea4-46d8-b079-bff93adaacac).
+
+### Doctoral schools
+The EEG seminar series is organized with the support of the Flemish government and of the doctoral schools of Social and Behavioural Sciences (SBS), Natural Sciences (NS), Life Sciences and Medicine (LSM) & Arts, Humanities and Law (AHL) of Ghent University. PhD students have the opportunity to receive credit with their doctoral schools for their participation (Transferable Skills - cluster "onderzoek & valorisatie").  
+
+For any questions, please e-mail the organizers Roos Doekemeijer (roos dot doekemeijer at ugent dot be), Sven Wientjes (sven dot wientjes at ugent dot be) or Raquel London (raquel dot london at ugent dot be)
 
 ## Program 2022-23
 <details><summary>click here for more</summary><p>
