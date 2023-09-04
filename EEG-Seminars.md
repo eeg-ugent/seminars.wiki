@@ -1,9 +1,9 @@
 Our EEG seminar series showcases state-of-the-art EEG analysis methods. Every year, two in-person seminars are organized, each featuring (international) speakers on a common topic. This year we focus on spatial filtering (Nov 25th 2022) and on frequency tagging & neural entrainment (May 12th 2023). We aim to foster an inspiring and interdisciplinary environment for PhD students, Post-Doc's and PI's to discuss the exciting possibilities EEG has to offer. 
 
 ## Program 2022-23
+<details><summary>click here for more</summary><p>
 
 ### Nov 25th 2022 - Spatial filtering - 13:00 - 17:00
-<details><summary>click here for more</summary><p>
 
 Spatial filtering methods (including e.g. Laplacian, ICA, PCA and generalized eigendecomposition) are widely applied in research and industry to reduce data-dimensionality and increase SNR. They can be used to denoise and to analyze data and offer interesting opportunities to increase the power of our analyses.<br/>
 
@@ -21,8 +21,6 @@ Simon is a mathematical engineer with an expertise in signal processing and data
 15:45 Coffee break<br/>
 16:15 Informal panel discussion with the speakers for PhD students<br/>
 17:00 Closing with drinks and snacks <br/>
-</p>
-</details>
 
 ### May 12th 2023 - Frequency tagging and neural entrainment - 13:00 - 17:00
 Frequency tagging probes the EEG for the level of processing of a certain stimulus. It can be used in fundamental research and also has industrial applications such as in brain computer interfaces. Our speakers will offer technical and critical insights on frequency tagging and the phenomenon of neural entrainment from varied perspectives.<br/>
@@ -44,3 +42,5 @@ Please register [here](https://event.ugent.be/registration/event/27a4ac96-7ea4-4
 The EEG seminar series is organized with the support of the Flemish government and of the doctoral schools of Social and Behavioural Sciences (SBS), Natural Sciences (NS), Life Sciences and Medicine (LSM) & Arts, Humanities and Law (AHL) of Ghent University. PhD students have the opportunity to receive credit with their doctoral schools for their participation (Transferable Skills - cluster "onderzoek & valorisatie").  
 
 For any questions, please e-mail the organizers Roos Doekemeijer (roos dot doekemeijer at ugent dot be) or Raquel London (raquel dot london at ugent dot be)
+</p>
+</details>
