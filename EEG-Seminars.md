@@ -1,5 +1,9 @@
 Our EEG seminar series showcases state-of-the-art EEG analysis methods. Every year, two in-person seminars are organized, each featuring (international) speakers on a common topic. In 2023-24 the topics will be machine learning in EEG research (19-Okt-23) and single-trial EEG analysis (31-May-24). We aim to foster an inspiring and interdisciplinary environment for PhD students, Post-Doc's and PI's to discuss the exciting possibilities EEG has to offer. 
 
+### Registration
+Registration is free, but required.<br/>
+Please register [here](https://event.ugent.be/registration/EEGseminar).
+
 ## Program 2023-24
 
 ### Oct 19th 2023 - EEG Machine Learning for science - 09:00 - 13:00
