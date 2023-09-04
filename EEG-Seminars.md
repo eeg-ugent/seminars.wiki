@@ -8,10 +8,13 @@ By allowing data-driven discoveries, machine learning can identify unexpected as
 integrate and analyze diverse data types such as EEG, behavior and model parameters.<br/>
 
 Speaker 1: [Prof. Diego Vidaurre](https://pure.au.dk/portal/en/persons/diego-vidaurre-henche(6f0f499e-8f69-4f1b-b085-c6fe574b7516).html)  (Aarhus University, DK)<br/>
-Diego Vidaurre is an Associate Professor at the Department of Clinical Health in Aarhus University, and honorary member of the Department of Psychiatry in Oxford University. He uses computational models to get a better understanding of the organization of spontaneous brain activity, characterise how the brain processes concurrent stimuli, and describe individual differences in how these processes occur.<br/>
+Diego is an Associate Professor at the Department of Clinical Health in Aarhus University, and honorary member of the Department of Psychiatry in Oxford University. He uses computational models to get a better understanding of the organization of spontaneous brain activity, characterise how the brain processes concurrent stimuli, and describe individual differences in how these processes occur.<br/>
 
-Speaker 2: [Dr. Simon Geirnaert](https://www.esat.kuleuven.be/stadius/person.php?id=2250) (KU Leuven, BE)<br/>
-Simon is a mathematical engineer with an expertise in signal processing and data mining. His research focuses on using the EEG to decode the locus of attention, and improve the performance of hearing aids. As a science communication enthusiast, he develops [video abstracts](https://www.youtube.com/channel/UCLSl9kM0FNGIjCRDjGYeY4Q), writes science blogs, and loves to deliver workshops and presentations.
+Speaker 2: [Prof. Jelmer Borst](https://www.jelmerborst.nl/) (University of Groningen, NL)<br/>
+Jelmer is an associate professor of Computational Cognitive Neuroscience in the Bernoulli Institute for Mathematics, Computer Science and Artificial Intelligence at the University of Groningen. His main research interest is the development and improvement of analysis methods that connect computational (cognitive) models to neuroimaging data. 
+
+Speaker 3: [Dr. Ingmar de Vries](https://www.ru.nl/en/people/vries-i-e-de) (Radboud University, NL)<br/>
+Ingmar is a Post-Doctoral researcher in the Predictive Brain Lab (PBL), led by Floris de Lange. He uses EEG and MEG to study predictive processing of naturalistic dynamic stimuli (e.g., videos of action sequences) in healthy human subjects. 
 
 **Full program**<br/>
 09:00 Lecture 1: Diego Vidaurre <br/>
