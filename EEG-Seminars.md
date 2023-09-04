@@ -36,7 +36,7 @@ Speaker 3: tbc
 
 ### Registration
 Registration is free, but required.<br/>
-Please register [here](https://event.ugent.be/registration/event/27a4ac96-7ea4-46d8-b079-bff93adaacac).
+Please register [here](https://event.ugent.be/registration/EEGseminar).
 
 ### Doctoral schools
 The EEG seminar series is organized with the support of the Flemish government and of the doctoral schools of Social and Behavioural Sciences (SBS), Natural Sciences (NS), Life Sciences and Medicine (LSM) & Arts, Humanities and Law (AHL) of Ghent University. PhD students have the opportunity to receive credit with their doctoral schools for their participation (Transferable Skills - cluster "onderzoek & valorisatie").  
