@@ -28,6 +28,32 @@ Ingmar is a Post-Doctoral researcher in the Predictive Brain Lab (PBL), led by F
 12:00 Lecture 3: Ingmar de Vries <br/>
 13:00 Closing <br/>
 
+#### Diego Vidaurre Henche
+<i>Thursday Oct 19, 09h00 - 10h00</i>
+
+<b>Beyond the hidden Markov model: applications for decoding and prediction of behaviour</b> <br>
+
+Brain activity is vastly multidimensional and complex. Not only across subjects, but also across experimental repetitions or trials, brain pattern show great variability that traditional methods are often limited to accommodate. As a way to find structure within this complexity, thus enabling efforts to find meaningful associations to behaviour, the Hidden Markov Model (HMM) has emerged in the last years as a general family of models that can be used across data modalities. In this talk, I will introduce the HMM in its most general form, and discuss two problems/solutions: (i) how the HMM can help us to describe the unique information that individual trials have above and beyond crude averages; and (ii) how we can use the individual subject HMMs to predict individual traits such as  brain age or intelligence.<br><br>
+
+---
+
+#### Jelmer Borst
+<i>Thursday Oct 19, 10h30 - 11h30</i>
+
+<b>Understanding Cognition One Stage at a Time: Discovering Cognitive Events on Single Trials</b> <br>
+
+Cognitive science has long investigated processing stages. Where the traditional methods of Donders and Sternberg were limited by behavioral measures, recent methods have used brain measures to track cognitive processing more directly. Here I will present one such a method, HMP, which is founded on two theories of EEG generation. Both the classical theory and the synchronized oscillation theory state that significant cognitive events cause multivariate voltage peaks that are added to the ongoing oscillations. The HMP method discovers such peaks, and thereby the onset of cognitive stages in EEG or MEG data using hidden semi-Markov models. It integrates the information present across all trials of all participants, to ultimately identify multivariate peaks on single trials. I will first show that this method can identify processing stages in simple decision and memory tasks, and that it can track which cognitive stages are affected by experimental conditions. Next, I will show that we can measure the onsets of cognitive stages at the single-trial level, allowing for many new ways to analyze data: from more precise ERP-like components, to within-stage connectivity, to linking continuous predictors to stage durations across trials. <br><br>
+
+---
+
+#### Ingmar de Vries
+<i>Thursday Oct 19, 12h00 - 13h00</i>
+
+<b></b> <br>
+
+In dynamic environments (e.g., traffic or sports), our brain is faced with a continuous stream of changing sensory input. Adaptive behavior requires our brain to predict unfolding external dynamics. While theories assume such dynamic prediction, empirical evidence is limited to static snapshots and indirect consequences. We developed a dynamic extension to representational similarity analysis (dRSA) that uses temporally variable models to capture neural representations of unfolding events across hierarchical levels (from perceptual to conceptual). This approach quantifies the match between a stimulus model at a given time-point and the neural representation at different (i.e., earlier, or later) time-points. We applied dRSA to source-reconstructed MEG data and demonstrate neural representations of observed (predictable) actions to be mostly predictive. Predictions encompass several timescales matching hierarchical levels of processing, such that high-level conceptual features are predicted earlier, while low-level perceptual features are predicted closer to real-time. Additionally, we manipulated prior stimulus knowledge at two levels by either inversion (up-down) or temporal piecewise scrambling of action videos and observe a feature-specific reduction of predictive representations and increased unpredicted post-stimulus representations. To conclude, this new approach demonstrates the predictive nature of neural representations of naturalistic dynamic input and provides support for predictive coding theories of the brain. <br><br>
+
+
 ### May 31st 2024 - Single trial EEG analysis - 13:00 - 17:00
 Single trial EEG analysis allows researchers to capture rapid and transient neural events that may be smoothed out when averaging across trials. This enables a more precise understanding of the dynamics of brain processes and their temporal relationships.<br/>
 
