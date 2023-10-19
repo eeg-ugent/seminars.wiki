@@ -1,3 +1,5 @@
+Today’s EEG seminar will take place in the library of the Dunantlaan 2 on the first floor. You can follow the signs for the Cutting EEG conference.
+
 Our EEG seminar series showcases state-of-the-art EEG analysis methods. Every year, two in-person seminars are organized, each featuring (international) speakers on a common topic. In 2023-24 the topics will be machine learning in EEG research (19-Okt-23) and single-trial EEG analysis (31-May-24). We aim to foster an inspiring and interdisciplinary environment for PhD students, Post-Doc's and PI's to discuss the exciting possibilities EEG has to offer. 
 
 ### Registration
