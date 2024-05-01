@@ -54,14 +54,12 @@ In dynamic environments (e.g., traffic or sports), our brain is faced with a con
 ### May 31st 2024 - Single trial EEG analysis - 13:00 - 17:00
 Single trial EEG analysis allows researchers to capture rapid and transient neural events that may be smoothed out when averaging across trials. This enables a more precise understanding of the dynamics of brain processes and their temporal relationships.<br/>
 
-Speaker 1: [Dr. Eelke Spaak](https://www.birmingham.ac.uk/staff/profiles/psychology/froemer-romy.aspx)  (University of Birmingham, UK)<br/> 
-Romy Frömer is an assistant professor at the University of Birmingham. She interested in how goals shape information processing prior to action, as well as when evaluating action outcomes e.g. to optimize learning. She is particularly interested in understanding how metacognition supports this flexibility in cognition. She uses EEG and computational modeling to answer these research questions<br/>
+Speaker 1: [Dr. Eelke Spaak](https://eelkespaak.nl/)  (Donders Institute, NL)<br/> 
 
 Speaker 2: [Dr. Romy Frömer](https://www.birmingham.ac.uk/staff/profiles/psychology/froemer-romy.aspx)  (University of Birmingham, UK)<br/> 
 Romy Frömer is an assistant professor at the University of Birmingham. She interested in how goals shape information processing prior to action, as well as when evaluating action outcomes e.g. to optimize learning. She is particularly interested in understanding how metacognition supports this flexibility in cognition. She uses EEG and computational modeling to answer these research questions<br/>
 
-Speaker 3: [Dr. Michael Nuñez](https://www.birmingham.ac.uk/staff/profiles/psychology/froemer-romy.aspx)  (University of Birmingham, UK)<br/> 
-Romy Frömer is an assistant professor at the University of Birmingham. She interested in how goals shape information processing prior to action, as well as when evaluating action outcomes e.g. to optimize learning. She is particularly interested in understanding how metacognition supports this flexibility in cognition. She uses EEG and computational modeling to answer these research questions<br/>
+Speaker 3: [Dr. Michael Nuñez](https://www.michaeldnunez.com/contact)  (University of Amsterdam, NL)<br/> 
 
 ### Registration
 Registration is free, but required.<br/>
