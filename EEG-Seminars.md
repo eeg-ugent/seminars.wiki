@@ -7,6 +7,7 @@ Please register [here](https://event.ugent.be/registration/EEGseminar).
 ## Program 2023-24
 
 ### Oct 19th 2023 - EEG Machine Learning for science - 09:00 - 13:00
+<details><summary>click here for more</summary><p>
 
 By allowing data-driven discoveries, machine learning can identify unexpected associations between brain processes and cognitive functions. It can 
 integrate and analyze diverse data types such as EEG, behavior and model parameters.<br/>
@@ -50,6 +51,7 @@ Cognitive science has long investigated processing stages. Where the traditional
 In dynamic environments (e.g., traffic or sports), our brain is faced with a continuous stream of changing sensory input. Adaptive behavior requires our brain to predict unfolding external dynamics. While theories assume such dynamic prediction, empirical evidence is limited to static snapshots and indirect consequences. We developed a dynamic extension to representational similarity analysis (dRSA) that uses temporally variable models to capture neural representations of unfolding events across hierarchical levels (from perceptual to conceptual). This approach quantifies the match between a stimulus model at a given time-point and the neural representation at different (i.e., earlier, or later) time-points. We applied dRSA to source-reconstructed MEG data and demonstrate neural representations of observed (predictable) actions to be mostly predictive. Predictions encompass several timescales matching hierarchical levels of processing, such that high-level conceptual features are predicted earlier, while low-level perceptual features are predicted closer to real-time. Additionally, we manipulated prior stimulus knowledge at two levels by either inversion (up-down) or temporal piecewise scrambling of action videos and observe a feature-specific reduction of predictive representations and increased unpredicted post-stimulus representations. To conclude, this new approach demonstrates the predictive nature of neural representations of naturalistic dynamic input and provides support for predictive coding theories of the brain. <br><br>
 
 ---
+</details>
 
 ### May 31st 2024 - Single trial EEG analysis - 13:00 - 17:00
 Single trial EEG analysis allows researchers to capture rapid and transient neural events that may be smoothed out when averaging across trials. This enables a more precise understanding of the dynamics of brain processes and their temporal relationships.<br/>
