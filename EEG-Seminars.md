@@ -59,10 +59,10 @@ Single trial EEG analysis allows researchers to capture rapid and transient neur
 Speaker 1: [Dr. Eelke Spaak](https://eelkespaak.nl/)  (Donders Institute, NL)<br/> 
 
 Speaker 2: [Dr. Romy Frömer](https://www.birmingham.ac.uk/staff/profiles/psychology/froemer-romy.aspx)  (University of Birmingham, UK)<br/> 
-Romy is assistant professor at the University of Birmingham. She interested in how goals shape information processing prior to action, as well as when evaluating action outcomes e.g. to optimize learning. She is particularly interested in understanding how metacognition supports this flexibility in cognition. She uses EEG and computational modeling to answer these research questions<br/>
+Romy is an assistant professor at the University of Birmingham. She interested in how goals shape information processing prior to action, as well as when evaluating action outcomes e.g. to optimize learning. She is particularly interested in understanding how metacognition supports this flexibility in cognition. She uses EEG and computational modeling to answer these research questions<br/>
 
 Speaker 3: [Dr. Michael Nuñez](https://www.michaeldnunez.com/contact)  (University of Amsterdam, NL)<br/> 
-Michael is assistant professor at the University of Amsterdam. He uses mathematical modeling to understand the brain and mind. His two main aims are 1) to further understanding of decision making and cognitive differences across individuals and 2) to develop modeling techniques that better test "neurocognitive" theories with real data. He evaluates electrical signals recorded from the brain while also evaluating human behavior during experiments. <br/>
+Michael is an assistant professor at the University of Amsterdam. He uses mathematical modeling to understand the brain and mind. His two main aims are 1) to further understanding of decision making and cognitive differences across individuals and 2) to develop modeling techniques that better test "neurocognitive" theories with real data. He evaluates electrical signals recorded from the brain while also evaluating human behavior during experiments. <br/>
 
 ### Registration
 Registration is free, but required.<br/>
