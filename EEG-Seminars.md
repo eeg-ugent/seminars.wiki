@@ -57,6 +57,7 @@ In dynamic environments (e.g., traffic or sports), our brain is faced with a con
 Single trial EEG analysis allows researchers to capture rapid and transient neural events that may be smoothed out when averaging across trials. This enables a more precise understanding of the dynamics of brain processes and their temporal relationships.<br/>
 
 Speaker 1: [Dr. Eelke Spaak](https://eelkespaak.nl/)  (Donders Institute, NL)<br/> 
+Eelke is an assistant professor and associate principal investigator at the Donders Institute, Radboud University Nijmegen. He is interested in how our conscious experience is co-determined by patterns of neural activity and connectivity and incoming sensory information. His research uses MEG, (intracranial) electrophysiology, and (“NeuroAI”) computational modelling to study the mechanisms underlying the integration between the two.
 
 Speaker 2: [Dr. Romy Frömer](https://www.birmingham.ac.uk/staff/profiles/psychology/froemer-romy.aspx)  (University of Birmingham, UK)<br/> 
 Romy is an assistant professor at the University of Birmingham. She interested in how goals shape information processing prior to action, as well as when evaluating action outcomes e.g. to optimize learning. She is particularly interested in understanding how metacognition supports this flexibility in cognition. She uses EEG and computational modeling to answer these research questions<br/>
