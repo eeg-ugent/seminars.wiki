@@ -1,13 +1,44 @@
-Our EEG seminar series showcases state-of-the-art EEG analysis methods. Every year, two in-person seminars are organized, each featuring (international) speakers on a common topic. In 2023-24 the topics will be machine learning in EEG research (19-Oct-23) and single-trial EEG analysis (31-May-24). We aim to foster an inspiring and interdisciplinary environment for PhD students, Post-Doc's and PI's to discuss the exciting possibilities EEG has to offer. 
+Our EEG seminar series showcases state-of-the-art EEG analysis methods. We aim to foster an inspiring and interdisciplinary environment for PhD students, Post-Doc's and PI's to discuss the exciting possibilities EEG has to offer. This year we focus on EEG hyperscanning and information theoretical measures for EEG in general and hyperscanning in particular.
 
 ### Registration
 Registration is free, but required.<br/>
-Please register [here](https://event.ugent.be/registration/EEGseminar).
+Please register [here](https://event.ugent.be/registration/EEGseminar ).
+
+### Doctoral schools
+The EEG seminar series is organized with the support of the Flemish government and of the doctoral schools of Social and Behavioural Sciences (SBS), Natural Sciences (NS), Life Sciences and Medicine (LSM) & Arts, Humanities and Law (AHL) of Ghent University. **PhD students have the opportunity to receive credit with their doctoral schools for their participation (Transferable Skills - cluster "onderzoek & valorisatie")**.  
+
+For any questions, please e-mail Raquel London (raquel dot london at ugent dot be)
+
+## Program 2025
+
+### Nov 7th 2025 - Methods for EEG Hyperscanning
+
+EEG hyperscanning is a method that allows us to study neural coupling during real social interaction and has recently enjoyed an explosive increase in popularity. This seminar is divided into two sessions: In the morning we will focus on information theoretical measures for EEG in general, and for hyperscanning in particular. In the afternoon we will focus on some of the problems that can be identified in hyperscanning research and how they can be solved.
+
+**Full program**<br/>
+
+**Session 1 - "Leslokaal 1.2"**<br/>
+09:00 - 09:35 Robin Ince  <br/>
+Coffee break<br/>
+09:50 - 10:25 Robin Ince  <br/>
+Coffee break<br/>
+10:40 - 11:15 Daniele Marinazzo <br/>
+Coffee break<br/>
+11:30 - 12:00 Federico Cassioli <br/>
+
+**Lunch** Location tbd <br/>
+
+**Session 2 -  "Leslokaal 3.2"**<br/>
+13:00 - 14:00 Clay Holroyd <br/>
+Coffee break<br/>
+14:30 - 15:30 Anna Zamm <br/>
+Coffee break<br/>
+16:00 - 17:00 Guillaume Dumas (online)  <br/>
+
 
 ## Program 2023-24
-
-### Oct 19th 2023 - EEG Machine Learning for science - 09:00 - 13:00
 <details><summary>click here for more</summary><p>
+### Oct 19th 2023 - EEG Machine Learning for science - 09:00 - 13:00
 
 By allowing data-driven discoveries, machine learning can identify unexpected associations between brain processes and cognitive functions. It can 
 integrate and analyze diverse data types such as EEG, behavior and model parameters.<br/>
@@ -51,7 +82,6 @@ Cognitive science has long investigated processing stages. Where the traditional
 In dynamic environments (e.g., traffic or sports), our brain is faced with a continuous stream of changing sensory input. Adaptive behavior requires our brain to predict unfolding external dynamics. While theories assume such dynamic prediction, empirical evidence is limited to static snapshots and indirect consequences. We developed a dynamic extension to representational similarity analysis (dRSA) that uses temporally variable models to capture neural representations of unfolding events across hierarchical levels (from perceptual to conceptual). This approach quantifies the match between a stimulus model at a given time-point and the neural representation at different (i.e., earlier, or later) time-points. We applied dRSA to source-reconstructed MEG data and demonstrate neural representations of observed (predictable) actions to be mostly predictive. Predictions encompass several timescales matching hierarchical levels of processing, such that high-level conceptual features are predicted earlier, while low-level perceptual features are predicted closer to real-time. Additionally, we manipulated prior stimulus knowledge at two levels by either inversion (up-down) or temporal piecewise scrambling of action videos and observe a feature-specific reduction of predictive representations and increased unpredicted post-stimulus representations. To conclude, this new approach demonstrates the predictive nature of neural representations of naturalistic dynamic input and provides support for predictive coding theories of the brain. <br><br>
 
 ---
-</details>
 
 ### May 31st 2024 - Single trial EEG analysis - 13:00 - 17:00
 Single trial EEG analysis allows researchers to capture rapid and transient neural events that may be smoothed out when averaging across trials. This enables a more precise understanding of the dynamics of brain processes and their temporal relationships.<br/>
@@ -76,6 +106,7 @@ Please register [here](https://event.ugent.be/registration/EEGseminar).
 The EEG seminar series is organized with the support of the Flemish government and of the doctoral schools of Social and Behavioural Sciences (SBS), Natural Sciences (NS), Life Sciences and Medicine (LSM) & Arts, Humanities and Law (AHL) of Ghent University. PhD students have the opportunity to receive credit with their doctoral schools for their participation (Transferable Skills - cluster "onderzoek & valorisatie").  
 
 For any questions, please e-mail the organizers Roos Doekemeijer (roos dot doekemeijer at ugent dot be), Sven Wientjes (sven dot wientjes at ugent dot be) or Raquel London (raquel dot london at ugent dot be)
+</details>
 
 ## Program 2022-23
 <details><summary>click here for more</summary><p>
