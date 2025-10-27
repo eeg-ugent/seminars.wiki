@@ -1,8 +1,8 @@
 Our EEG seminar series showcases state-of-the-art EEG analysis methods. We aim to foster an inspiring and interdisciplinary environment for PhD students, Post-Doc's and PI's to discuss the exciting possibilities EEG has to offer. This year we focus on EEG hyperscanning and information theoretical measures for EEG in general and hyperscanning in particular.
 
 ### Registration
-Registration is free, but required.<br/>
-Please register [here](https://event.ugent.be/registration/EEGseminar ).
+Registration is free, but required (so we know how many people we have for lunch & coffee).<br/>
+Please register [here](https://event.ugent.be/registration/EEGseminar2526).
 
 ### Doctoral schools
 The EEG seminar series is organized with the support of the Flemish government and of the doctoral schools of Social and Behavioural Sciences (SBS), Natural Sciences (NS), Life Sciences and Medicine (LSM) & Arts, Humanities and Law (AHL) of Ghent University. **PhD students have the opportunity to receive credit with their doctoral schools for their participation (Transferable Skills - cluster "onderzoek & valorisatie")**.  
@@ -13,27 +13,25 @@ For any questions, please e-mail Raquel London (raquel dot london at ugent dot b
 
 ### Nov 7th 2025 - Methods for EEG Hyperscanning
 
-EEG hyperscanning is a method that allows us to study neural coupling during real social interaction and has recently enjoyed an explosive increase in popularity. This seminar is divided into two sessions: In the morning we will focus on information theoretical measures for EEG in general, and for hyperscanning in particular. In the afternoon we will focus on some of the problems that can be identified in hyperscanning research and how they can be solved.
+EEG hyperscanning is a method that allows us to study neural coupling during real social interaction and has recently enjoyed an explosive increase in popularity. We'll start by exploring information theoretical measures for EEG in general, and for hyperscanning in particular. Then we will focus on some of the problems that can be identified in hyperscanning research and how they might be solved. Finally we will look to the future and explore some of the exciting possibilities EEG hyperscanning has to offer.
 
 **Full program**<br/>
 
 **Session 1 - "Leslokaal 1.2"**<br/>
-09:00 - 09:35 Robin Ince  <br/>
+09:00 - 10:30 Robin Ince (University of Glasgow) - Mutual information for multivariate non-linear data analysis <br/>
 Coffee break<br/>
-09:50 - 10:25 Robin Ince  <br/>
-Coffee break<br/>
-10:40 - 11:15 Daniele Marinazzo <br/>
-Coffee break<br/>
-11:30 - 12:00 Federico Cassioli <br/>
+10:55 - 11:30 Daniele Marinazzo (UGent) - Recipes and applications for multivariate information decomposition <br/>
+11:30 - 12:30 Clay Holroyd (UGent) - Interbrain Synchrony: On Wavy Ground <br/>
 
 **Lunch** Location tbd <br/>
 
 **Session 2 -  "Leslokaal 3.2"**<br/>
-13:00 - 14:00 Clay Holroyd <br/>
+
+14:00 - 14:30 Federico Cassioli (UGent) - tbd <br/>
+14:30 - 15:30 Anna Zamm (Aarhus University) - Guidelines for EEG hyperscanning in joint action
+research <br/>
 Coffee break<br/>
-14:30 - 15:30 Anna Zamm <br/>
-Coffee break<br/>
-16:00 - 17:00 Guillaume Dumas (online)  <br/>
+16:00 - 17:00 Guillaume Dumas (University of Montreal - presents online) - Multi-Brain Neuroscience of Inter-Brain Synchronization: from Biological Mechanisms in Humans to Computational Principles for AI <br/>
 
 
 ## Program 2023-24
