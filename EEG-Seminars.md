@@ -18,20 +18,20 @@ EEG hyperscanning is a method that allows us to study neural coupling during rea
 **Full program**<br/>
 
 **Session 1 - "Leslokaal 1.2"**<br/>
-09:00 - 10:30 Robin Ince (University of Glasgow) - Mutual information for multivariate non-linear data analysis <br/>
+09:00 - 10:30 [Robin Ince](https://scholar.google.be/citations?user=tI7ZazkAAAAJ&hl=nl&oi=ao) (University of Glasgow) - Mutual information for multivariate non-linear data analysis <br/>
 Coffee break<br/>
-10:55 - 11:30 Daniele Marinazzo (UGent) - Recipes and applications for multivariate information decomposition <br/>
-11:30 - 12:30 Clay Holroyd (UGent) - Interbrain Synchrony: On Wavy Ground <br/>
+10:55 - 11:30 [Daniele Marinazzo](https://scholar.google.com/citations?user=OJbWSLoAAAAJ&hl=en) (UGent) - Recipes and applications for multivariate information decomposition <br/>
+11:30 - 12:30 [Clay Holroyd](https://scholar.google.be/citations?user=jhuDJYYAAAAJ&hl=nl&oi=sra) (UGent) - Interbrain Synchrony: On Wavy Ground <br/>
 
 **Lunch** Location tbd <br/>
 
 **Session 2 -  "Leslokaal 3.2"**<br/>
 
-14:00 - 14:30 Federico Cassioli (UGent) - tbd <br/>
-14:30 - 15:30 Anna Zamm (Aarhus University) - Guidelines for EEG hyperscanning in joint action
+14:00 - 14:30 [Federico Cassioli](https://scholar.google.com/citations?user=f1o-EUwAAAAJ) (UGent) - tbd <br/>
+14:30 - 15:30 [Anna Zamm](https://scholar.google.be/citations?user=7A7_KMUAAAAJ&hl=nl&oi=sra) (Aarhus University) - Guidelines for EEG hyperscanning in joint action
 research <br/>
 Coffee break<br/>
-16:00 - 17:00 Guillaume Dumas (University of Montreal - presents online) - Multi-Brain Neuroscience of Inter-Brain Synchronization: from Biological Mechanisms in Humans to Computational Principles for AI <br/>
+16:00 - 17:00 [Guillaume Dumas](https://scholar.google.be/citations?user=TakXk9MAAAAJ&hl=nl&oi=sra) (University of Montreal - presents online) - Multi-Brain Neuroscience of Inter-Brain Synchronization: from Biological Mechanisms in Humans to Computational Principles for AI <br/>
 
 
 ## Program 2023-24
