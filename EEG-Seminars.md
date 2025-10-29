@@ -20,7 +20,7 @@ EEG hyperscanning is a method that allows us to study neural coupling during rea
 **Session 1 - "Leslokaal 1.2"**<br/>
 09:00 - 10:30 [Robin Ince](https://scholar.google.be/citations?user=tI7ZazkAAAAJ&hl=nl&oi=ao) (University of Glasgow) - Mutual information for multivariate non-linear data analysis <br/>
 Coffee break<br/>
-10:55 - 11:30 [Daniele Marinazzo](https://scholar.google.com/citations?user=OJbWSLoAAAAJ&hl=en) (UGent) - Recipes and applications for multivariate information decomposition <br/>
+11:00 - 11:30 [Daniele Marinazzo](https://scholar.google.com/citations?user=OJbWSLoAAAAJ&hl=en) (UGent) - Recipes and applications for multivariate information decomposition <br/>
 11:30 - 12:30 [Clay Holroyd](https://scholar.google.be/citations?user=jhuDJYYAAAAJ&hl=nl&oi=sra) (UGent) - Interbrain Synchrony: On Wavy Ground <br/>
 
 **Lunch** Location tbd <br/>
