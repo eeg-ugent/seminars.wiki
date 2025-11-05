@@ -23,7 +23,7 @@ Coffee break<br/>
 11:00 - 11:30 [Daniele Marinazzo](https://scholar.google.com/citations?user=OJbWSLoAAAAJ&hl=en) (UGent) - Recipes and applications for multivariate information decomposition <br/>
 11:30 - 12:30 [Clay Holroyd](https://scholar.google.be/citations?user=jhuDJYYAAAAJ&hl=nl&oi=sra) (UGent) - Interbrain Synchrony: On Wavy Ground <br/>
 
-**Lunch** Location tbd <br/>
+**Lunch** Foyer 1st Floor <br/>
 
 **Session 2 -  "Leslokaal 3.2"**<br/>
 
