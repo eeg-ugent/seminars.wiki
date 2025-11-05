@@ -28,7 +28,7 @@ Coffee break<br/>
 **Session 2 -  "Leslokaal 3.2"**<br/>
 
 14:00 - 15:00 [Anna Zamm](https://scholar.google.be/citations?user=7A7_KMUAAAAJ&hl=nl&oi=sra) (Aarhus University) - Guidelines for EEG hyperscanning in joint action research <br/>
-15:00 - 15:30 [Federico Cassioli](https://scholar.google.com/citations?user=f1o-EUwAAAAJ) (UGent) - tbd <br/>
+15:00 - 15:30 [Federico Cassioli](https://scholar.google.com/citations?user=f1o-EUwAAAAJ) (UGent) - Measuring Inter-Brain Synchrony: A Proposed Paradigm and Analytical Tools. <br/>
 Coffee break<br/>
 16:00 - 17:00 [Guillaume Dumas](https://scholar.google.be/citations?user=TakXk9MAAAAJ&hl=nl&oi=sra) (University of Montreal - presents online) - Multi-Brain Neuroscience of Inter-Brain Synchronization: from Biological Mechanisms in Humans to Computational Principles for AI <br/>
 
